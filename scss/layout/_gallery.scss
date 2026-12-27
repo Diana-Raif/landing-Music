@@ -1,0 +1,57 @@
+.gallery {
+    padding: 100px 0;
+    position: relative;
+    
+    background: linear-gradient(to bottom, rgba(252, 82, 82, 0.05) 0%, rgba(255, 255, 255, 1) 30%);
+
+    &__bg-wrapper {
+        position: absolute;
+        top: 0;
+        left: 30%;
+        transform: translateX(-50%);
+        
+        @include size(360px);
+        
+        padding: 36px;
+        box-sizing: border-box;
+        
+        z-index: -1;
+        pointer-events: none;
+    }
+
+    &__bg-logo {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        opacity: 0.1;
+    }
+
+    &__title {
+        text-align: center;
+        @include font($fs-h2, $fw-bold, $lh-snug);
+        margin-bottom: 50px;
+        color: $text-dark;
+        position: relative;
+        z-index: 1; 
+    }
+
+    &__swiper {
+        width: 100%;
+        padding: 20px 0 40px; 
+        position: relative; 
+    }
+    &__nav {
+        @include circle-nav-btn; 
+        top: 45%; 
+        
+        &--prev { 
+            left: 75px;
+        }
+        &--next { 
+            right: 75px; 
+        }
+        @include respond-to(tablet) {
+            display: none; 
+        }
+    }
+}

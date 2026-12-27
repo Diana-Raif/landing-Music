@@ -1,0 +1,226 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", Tahoma, Geneva, Verdana, sans-serif;
+  color: #222222;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: 100%;
+  max-width: 1170px;
+  margin: 0 auto;
+  padding: 0 15px;
+  overflow: visible;
+}
+@media (max-width: 900px) {
+  .container {
+    padding: 0 20px;
+  }
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 18px 34px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5;
+  text-transform: none;
+  font-family: "Montserrat", Tahoma, Geneva, Verdana, sans-serif;
+  white-space: nowrap;
+}
+.btn:hover {
+  transform: translateY(-2px);
+}
+.btn__icon {
+  font-size: 1em;
+  transition: transform 0.3s ease;
+}
+.btn:hover .btn__icon {
+  transform: translateX(5px);
+}
+.btn--primary {
+  background-color: #FC5252;
+  color: #ffffff;
+}
+.btn--primary:hover {
+  background-color: #fb2020;
+}
+.btn--blue {
+  background-color: #381DDB;
+  color: #ffffff;
+}
+.btn--blue:hover {
+  background-color: #2c17ae;
+}
+.btn--white {
+  background-color: #ffffff;
+  color: #381DDB;
+}
+.btn--white:hover {
+  background-color: #f2f2f2;
+}
+.btn--ghost {
+  background-color: transparent;
+  color: #ffffff;
+  padding: 0;
+  gap: 8px;
+}
+.btn--ghost:hover {
+  color: rgba(255, 255, 255, 0.7);
+  transform: none;
+}
+
+.error-page {
+  background: url("../../img/bg/bg.png") center/cover no-repeat;
+  color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 60px 20px;
+}
+.error-page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.2);
+}
+.error-page .container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+.error-page__content {
+  text-align: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.error-page__countdown {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  margin-bottom: 35px;
+}
+.error-page__countdown .countdown__item {
+  font-size: 180px;
+  font-weight: 700;
+  line-height: 1;
+  text-transform: none;
+  font-family: "Countdown";
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.8);
+}
+.error-page__title {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: none;
+  font-family: "Montserrat", Tahoma, Geneva, Verdana, sans-serif;
+  margin-bottom: 24px;
+}
+.error-page__subtitle {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-transform: none;
+  font-family: "Raleway", sans-serif;
+  max-width: 650px;
+  margin: 0 auto 40px;
+  opacity: 0.9;
+}
+.error-page__buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+}
+
+@media (min-width: 1000px) {
+  .error-page__countdown .countdown__item {
+    font-size: min(9vw, 144px);
+    color: #ffffff;
+    -webkit-text-stroke: 0;
+    filter: url(#timer-outline);
+  }
+}
+@media (max-width: 768px) {
+  .error-page__title {
+    font-size: 32px;
+  }
+  .error-page__subtitle {
+    font-size: 16px;
+  }
+  .error-page__countdown {
+    margin-bottom: 25px;
+  }
+  .error-page__countdown .countdown__item {
+    font-size: 120px;
+  }
+}
+@media (max-width: 480px) {
+  .error-page {
+    padding: 40px 15px;
+  }
+  .error-page__title {
+    font-size: 26px;
+  }
+  .error-page__subtitle {
+    font-size: 14px;
+  }
+  .error-page__countdown .countdown__item {
+    font-size: 90px;
+    -webkit-text-stroke-width: 1.5px;
+  }
+}
+@font-face {
+  font-family: "Countdown";
+  src: url("../../webfonts/montserrat-bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("../../webfonts/montserrat.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Raleway";
+  src: url("../../webfonts/raleway.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

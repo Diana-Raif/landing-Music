@@ -1,0 +1,66 @@
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 18px 34px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    @include font($fs-body, $fw-bold, $lh-normal, none, $font-main);
+    white-space: nowrap;
+    
+    &:hover {
+        transform: translateY(-2px);
+    }
+
+    &__icon {
+        font-size: 1em; 
+        transition: transform 0.3s ease;
+    }
+
+    &:hover &__icon {
+        transform: translateX(5px);
+    }
+
+    &--primary {
+        background-color: $accent-color;
+        color: $white;
+
+        &:hover {
+            background-color: darken($accent-color, 10%);
+        }
+    }
+
+    &--blue {
+        background-color: $primary-color;
+        color: $white;
+
+        &:hover {
+            background-color: darken($primary-color, 10%);
+        }    
+    }
+    
+    &--white {
+        background-color: $white;
+        color: $primary-color;
+
+        &:hover {
+            background-color: darken($white, 5%);
+        }
+    }
+
+    &--ghost {
+        background-color: transparent;
+        color: $white;
+        padding: 0;
+        gap: 8px;
+
+        &:hover {
+            color: rgba($white, 0.7);
+            transform: none;
+        }
+    }
+}
