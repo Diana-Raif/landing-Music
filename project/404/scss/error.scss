@@ -1,0 +1,33 @@
+
+@import '../../scss/styles/_vars';
+@import '../../scss/styles/_mixins';
+
+@import '../../scss/base/_reset';
+@import '../../scss/components/_buttons';
+
+@import '../../scss/layout/_error-page';
+
+
+@font-face {
+    font-family: 'Countdown';
+    src: url('../../webfonts/montserrat-bold.woff2') format('woff2');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url('../../webfonts/montserrat.woff2') format('woff2');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Raleway';
+    src: url('../../webfonts/raleway.woff2') format('woff2');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}

@@ -1,0 +1,63 @@
+.card {
+    @include size(370px, 326px);
+    flex-shrink: 0; 
+    box-sizing: border-box;
+    padding: 90px 20px 30px; 
+    border-radius: 24px;
+    text-align: left;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    
+    opacity: 0.5;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+
+    &__icon {
+        @include size(40px);
+        margin-bottom: 30px;
+        object-fit: contain;
+        transition: filter 0.3s ease;
+    }
+
+    &__title {
+        margin-bottom: 15px;
+        font-size: $fs-h3;
+        font-weight: $fw-semibold;
+    }
+
+    &__text {
+        font-size: $fs-additional;
+        color: $text-light;
+        transition: color 0.3s ease;
+        line-height: $lh-loose;
+    }
+
+    &.swiper-slide-active {
+        opacity: 1;
+        transform: scale(1.05);
+        z-index: 2;
+    }
+
+    @each $name, $color in $categories {
+        &--#{$name} {
+            background-color: rgba($color, 0.1);
+            color: $color;
+
+            &.swiper-slide-active {
+                background-color: $color; 
+                color: $white;
+                box-shadow: 0 10px 20px rgba($color, 0.3);
+
+                .card__icon {
+                    filter: brightness(0) invert(1);
+                }
+
+                .card__text {
+                    color: rgba($white, 0.9);
+                }
+            }
+        }
+    }
+}

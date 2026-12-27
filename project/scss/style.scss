@@ -1,0 +1,19 @@
+@import 'styles/_vars';
+@import 'styles/_mixins';
+
+@import 'base/_reset';
+
+@import 'components/_buttons';
+@import 'components/_cards';
+@import 'components/_gallery-card.scss';
+@import 'components/_tabs';
+
+@import 'layout/_header';
+@import 'layout/_hero';
+@import 'layout/_categories';
+@import 'layout/_about';
+@import 'layout/_singers';
+@import 'layout/_schedule';
+@import 'layout/_testimonials';
+@import 'layout/_gallery';
+@import 'layout/_footer';

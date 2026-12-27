@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Event</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/layout.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+                <nav class="header__nav nav">
+                <a href="#" class="nav__logo logo">Musik.</a>
+                <div class="nav__list">
+                    <ul class="nav__items">
+                        <li class="nav__item"><a href="#hero" class="nav__link">Home</a></li>
+                        <li class="nav__item"><a href="#singers" class="nav__link">Speakers</a></li>
+                        <li class="nav__item"><a href="#schedule" class="nav__link">Schedule</a></li>
+                        <li class="nav__item"><a href="#contact" class="nav__link">Contact Us</a></li>
+                    </ul>
+                    <a href="#" class="btn btn--white nav__btn">Get Tickets</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="hero__content">
+                    <h1 class="hero__title">
+                        The Best Experience Of <br>
+                        <span class="hero__title-accent">Music</span> In 2021
+                    </h1>
+                    <p class="hero__subtitle">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse vitae ligula placerat, eleifend ex non, vehicula libero. Suspendisse eget tellus lectus.
+                    </p>
+
+                    <div class="hero__buttons">
+                        <a href="#" class="btn btn--primary">Get Started</a>
+                        <a href="#" class="btn btn--ghost">
+                            <i class="far fa-play-circle"></i> Watch Video
+                        </a>
+                    </div>
+                </div>
+
+                <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+                    <defs>
+                        <filter id="timer-outline">
+                            <feMorphology in="SourceAlpha" operator="dilate" radius="1" result="outer"/>
+                            <feMorphology in="SourceAlpha" operator="erode" radius="1" result="inner"/>
+                            <feComposite in="outer" in2="inner" operator="out" result="edge"/>
+                            <feFlood flood-color="white" flood-opacity=".5"/>
+                            <feComposite in2="edge" operator="in"/>
+                        </filter>
+                    </defs>
+                </svg>
+                <div class="countdown">
+                    <div class="countdown__item">22d</div>
+                    <div class="countdown__item">13h</div>
+                    <div class="countdown__item">46m</div>
+                    <div class="countdown__item">18s</div>
+                </div>
+            </div>
+        </section>
+        <section class="categories">
+    <div class="container">
+        <h2 class="categories__title"><span class="categories__title-accent">Explore</span> By Category</h2>
+        
+        <div class="categories__wrapper">
+            <div class="swiper categories__swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide card card--pop">
+                        <img src="img/icons/Dj-Mixer.png" alt="Pop" class="card__icon">
+                        <h3 class="card__title">Pop</h3>
+                        <p class="card__text">Duis nec sodales nibh. Proin lectus tortor, rutrum vel vulputate vitae</p>
+                    </div>
+                    <div class="swiper-slide card card--folk">
+                        <img src="img/icons/Bagpipes.png" alt="Folk" class="card__icon">
+                        <h3 class="card__title">Folk</h3>
+                        <p class="card__text">Duis nec sodales nibh. Proin lectus tortor, rutrum vel vulputate vitae</p>
+                    </div>
+                    <div class="swiper-slide card card--instrumental">
+                        <img src="img/icons/Saxophone.png" alt="Instrumental" class="card__icon">
+                        <h3 class="card__title">Instrumental</h3>
+                        <p class="card__text">Duis nec sodales nibh. Proin lectus tortor, rutrum vel vulputate vitae</p>
+                    </div>
+                    <div class="swiper-slide card card--rock">
+                        <img src="img/icons/Guitar.png" alt="Rock" class="card__icon">
+                        <h3 class="card__title">Rock</h3>
+                        <p class="card__text">Duis nec sodales nibh. Proin lectus tortor, rutrum vel vulputate vitae</p>
+                    </div>
+                    <div class="swiper-slide card card--jazz">
+                        <img src="img/icons/Trumpet.png" alt="Jazz" class="card__icon">
+                        <h3 class="card__title">Jazz</h3>
+                        <p class="card__text">Duis nec sodales nibh. Proin lectus tortor, rutrum vel vulputate vitae</p>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="categories__nav categories__nav--prev">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="categories__nav categories__nav--next">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </div>
+</section>
+        <section class="about">
+            <div class="container">
+                <div class="about__images">
+                    <img src="img/about/about2.png" alt="About 2" class="about__img about__img--back">
+                    <img src="img/about/about1.png" alt="About 1" class="about__img about__img--front">
+                </div>
+                <div class="about__content">
+                    <h2 class="about__title">About Musik</h2>
+                    <p class="about__text">Fusce justo mi, vehicula id arcu et, dapibus tristique lectus. Vivamus a elit sodales, tincidunt nunc non, maximus lacus. Fusce a augue sed dolor auctor iaculis vitae id mauris. Integer ut lectus non neque suscipit luctus. Mauris et erat id ipsum condimentum cursus. Sed tempus enim non massa mattis iaculis. In quis massa risus</p>
+                    <a href="#" class="btn btn--blue">
+                        Learn More <i class="fas fa-arrow-right btn__icon"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="singers" id="singers">
+            <div class="container">
+                <div class="singers__content">
+                    <h2 class="singers__title">Singers</h2>
+                    <p class="singers__text">Fusce justo mi, vehicula id arcu et, dapibus tristique lectus. Vivamus a elit sodales, tincidunt nunc non, maximus lacus. Fusce a augue sed dolor auctor iaculis vitae id mauris. Integer ut lectus non neque suscipit luctus. Mauris et erat id ipsum condimentum cursus. Sed tempus enim non massa mattis iaculis. In quis massa risus</p>
+                    <a href="#" class="btn btn--blue">
+                        View All Singers <i class="fas fa-arrow-right btn__icon"></i>
+                    </a>
+                </div>
+                <div class="singers__grid">
+                    <img src="img/singers/singers-(2).png" alt="Singer 1" class="singers__img singers__img--1">
+                    <img src="img/singers/singers-(4).png" alt="Singer 2" class="singers__img singers__img--2">
+                    <img src="img/singers/singers-(3).png" alt="Singer 3" class="singers__img singers__img--3">
+                    <img src="img/singers/singers-(1).png" alt="Singer 4" class="singers__img singers__img--4">
+                </div>
+            </div>
+        </section>
+        <section class="schedule" id="schedule">
+            <div class="container">
+                <h2 class="schedule__title">Event Schedule</h2>
+
+                <div class="schedule__tabs tabs">
+                    <button class="tabs__btn tabs__btn--active" onclick="openDay(event, 'day1')">
+                        Day 01 <br><span class="tabs__date">16 August</span>
+                    </button>
+
+                    <button class="tabs__btn" onclick="window.location.href='404/404.html'">
+                        Day 02 <br><span class="tabs__date">17 August</span>
+                    </button>
+
+                    <button class="tabs__btn" onclick="window.location.href='404/404.html'">
+                        Day 03 <br><span class="tabs__date">18 August</span>
+                    </button>
+                </div>
+
+                <div id="day1" class="schedule__content tabs-content" style="display: block;">
+                    <div class="schedule-table">
+                        <div class="schedule-table__row schedule-table__row--header">
+                            <div class="schedule-table__cell">Time</div>
+                            <div class="schedule-table__cell">Content</div>
+                            <div class="schedule-table__cell">Speakers</div>
+                        </div>
+
+                        <div class="schedule-table__row">
+                            <div class="schedule-table__cell schedule-table__cell--time">11:00 AM to 12:00 PM</div>
+                            <div class="schedule-table__cell schedule-table__cell--desc">
+                                <strong>Vestibulum vel eros vel metus lacinia feugiat a nec metus.</strong>
+                            </div>
+                            <div class="schedule-table__cell">
+                                <div class="speaker">
+                                    <img src="img/schedule/schedule-(3).png" alt="Speaker" class="speaker__photo">
+                                    <div class="speaker__info">
+                                        <p class="speaker__name">Yui Ronald</p>
+                                        <span class="speaker__booth">Booth: <b>2F12</b></span>
+                                    </div>
+                                </div>
+                                <a href="#" class="speaker__link speaker__link--preview">
+                                    Preview <i class="far fa-circle-play"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="schedule-table__row">
+                            <div class="schedule-table__cell schedule-table__cell--time">12:00 PM to 03:00 PM</div>
+                            <div class="schedule-table__cell schedule-table__cell--desc">
+                                <p>Duis nec sodales nibh. Proin lectus tortor, rutrum vel vulputate vitae, fringilla id magna. Vestibulum ornare eget urna nec pulvinar. Praesent porttitor convallis blandit. Fusce vel egestas dolor. Donec eu augue enim. Donec rutrum non lacus ac rhoncus. Morbi quis luctus leo, nec cursus ex.</p>
+                            </div>
+                            <div class="schedule-table__cell schedule-table__cell--vertical">
+                                <div class="speaker">
+                                    <img src="img/schedule/schedule-(2).png" alt="Speaker" class="speaker__photo">
+                                    <div class="speaker__info">
+                                        <p class="speaker__name">Bob John</p>
+                                        <span class="speaker__booth">Booth: <b>3G12</b></span>
+                                    </div>
+                                </div>
+                                <div class="speaker">
+                                    <img src="img/schedule/schedule-(3).png" alt="Speaker" class="speaker__photo">
+                                    <div class="speaker__info">
+                                        <p class="speaker__name">Yui Ronald</p>
+                                        <span class="speaker__booth">Booth: <b>2F12</b></span>
+                                    </div>
+                                </div>
+                                <div class="speaker">
+                                    <img src="img/schedule/schedule-(4).png" alt="Speaker" class="speaker__photo">
+                                    <div class="speaker__info">
+                                        <p class="speaker__name">Emma Satoshi</p>
+                                        <span class="speaker__booth">Booth: <b>2A35</b></span>
+                                    </div>
+                                </div>
+                                <a href="#" class="speaker__link speaker__link--live">
+                                    Live <i class="fas fa-video"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="schedule-table__row">
+                            <div class="schedule-table__cell schedule-table__cell--time">03:00 PM to 04:00 PM</div>
+                            <div class="schedule-table__cell schedule-table__cell--desc">
+                                <strong>Vestibulum vel eros vel metus lacinia feugiat a nec metus.</strong>
+                            </div>
+                            <div class="schedule-table__cell schedule-table__cell--vertical">
+                                <div class="speaker">
+                                    <img src="img/schedule/schedule-(5).png" alt="Speaker" class="speaker__photo">
+                                    <div class="speaker__info">
+                                        <p class="speaker__name">Sasha Jackson</p>
+                                        <span class="speaker__booth">Booth: <b>2F18</b></span>
+                                    </div>
+                                </div>
+                                <div class="speaker">
+                                    <img src="img/schedule/schedule-(1).png" alt="Speaker" class="speaker__photo">
+                                    <div class="speaker__info">
+                                        <p class="speaker__name">Diana Brock</p>
+                                        <span class="speaker__booth">Booth: <b>2F24</b></span>
+                                    </div>
+                                </div>
+                                <a href="#" class="speaker__link speaker__link--upcoming">
+                                    Upcoming <i class="far fa-clock"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="testimonials">
+            <div class="container">
+                <h2 class="testimonials__title">Testimonials</h2>
+                <div class="testimonials__wrapper">
+                    <div class="testimonial testimonial--side">
+<p class="testimonial__text">
+                            Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+                        </p>
+                        <img src="img/testimonials/testimonials-(3).png" alt="User" class="testimonial__photo">
+                        <p class="testimonial__name">Ellie James</p>
+                        <p class="testimonial__site">ipsum.com</p>
+                    </div>
+                    <div class="testimonial testimonial--main">
+                        
+                        <p class="testimonial__text">
+                            Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+                        </p>
+                        <img src="img/testimonials/testimonials-(2).png" alt="User" class="testimonial__photo">
+                        <p class="testimonial__name">Johnny Doe</p>
+                        <p class="testimonial__site">ipsum.com</p>
+                    </div>
+                    <div class="testimonial testimonial--side">
+<p class="testimonial__text">
+                            Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+                        </p>
+                        <img src="img/testimonials/testimonials-(1).png" alt="User" class="testimonial__photo">
+                        <p class="testimonial__name">Myne Barack</p>
+                        <p class="testimonial__site">ipsum.com</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="gallery">
+            <div class="gallery__bg-wrapper">
+                <img src="img/bg/insta-bg.png" alt="Instagram Background" class="gallery__bg-logo">
+            </div>
+            <div class="container">
+        <h2 class="gallery__title">See our Best Shots</h2>
+
+        <div class="swiper gallery__swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide gallery-card">
+                    <div class="gallery-card__img-wrapper">
+                        <img src="img/gallery/gallery-(2).png" alt="Concert" class="gallery-card__img">
+                    </div>
+                    <div class="gallery-card__stats">
+                        <span class="gallery-card__stat"><img src="img/icons/like.png" alt="Likes"> 412</span>
+                        <span class="gallery-card__stat"><img src="img/icons/chat.png" alt="Comments"> 140</span>
+                    </div>
+                    <p class="gallery-card__title">Lorem Ipsum Amet</p>
+                    <p class="gallery-card__tags">#music #concert #conference #london #event #artist #dj #soundtrack #dance</p>
+                </div>
+
+                <div class="swiper-slide gallery-card">
+                    <div class="gallery-card__img-wrapper">
+                        <img src="img/gallery/gallery-(4).png" alt="Concert" class="gallery-card__img">
+                    </div>
+                    <div class="gallery-card__stats">
+                        <span class="gallery-card__stat"><img src="img/icons/like.png" alt="Likes"> 412</span>
+                        <span class="gallery-card__stat"><img src="img/icons/chat.png" alt="Comments"> 140</span>
+                    </div>
+                    <p class="gallery-card__title">Lorem Ipsum Amet</p>
+                    <p class="gallery-card__tags">#music #concert #conference #london #event #artist #dj #soundtrack #dance</p>
+                </div>
+
+                <div class="swiper-slide gallery-card">
+                    <div class="gallery-card__img-wrapper">
+                        <img src="img/gallery/gallery-(3).png" alt="Concert" class="gallery-card__img">
+                    </div>
+                    <div class="gallery-card__stats">
+                        <span class="gallery-card__stat"><img src="img/icons/like.png" alt="Likes"> 412</span>
+                        <span class="gallery-card__stat"><img src="img/icons/chat.png" alt="Comments"> 140</span>
+                    </div>
+                    <p class="gallery-card__title">Lorem Ipsum Amet</p>
+                    <p class="gallery-card__tags">#music #concert #conference #london #event #artist #dj #soundtrack #dance</p>
+                </div>
+
+                <div class="swiper-slide gallery-card">
+                    <div class="gallery-card__img-wrapper">
+                        <img src="img/gallery/gallery-(5).png" alt="Concert" class="gallery-card__img">
+                    </div>
+                    <div class="gallery-card__stats">
+                        <span class="gallery-card__stat"><img src="img/icons/like.png" alt="Likes"> 412</span>
+                        <span class="gallery-card__stat"><img src="img/icons/chat.png" alt="Comments"> 140</span>
+                    </div>
+                    <p class="gallery-card__title">Lorem Ipsum Amet</p>
+                    <p class="gallery-card__tags">#music #concert #conference #london #event #artist #dj #soundtrack #dance</p>
+                </div>
+
+                <div class="swiper-slide gallery-card">
+                    <div class="gallery-card__img-wrapper">
+                        <img src="img/gallery/gallery-(1).png" alt="Concert" class="gallery-card__img">
+                    </div>
+                    <div class="gallery-card__stats">
+                        <span class="gallery-card__stat"><img src="img/icons/like.png" alt="Likes"> 412</span>
+                        <span class="gallery-card__stat"><img src="img/icons/chat.png" alt="Comments"> 140</span>
+                    </div>
+                    <p class="gallery-card__title">Lorem Ipsum Amet</p>
+                    <p class="gallery-card__tags">#music #concert #conference #london #event #artist #dj #soundtrack #dance</p>
+                </div>
+            </div>
+        </div>
+        <button class="gallery__nav gallery__nav--prev">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="gallery__nav gallery__nav--next">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+    </div>
+</section>
+    </main>
+        <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <a href="#" class="footer__logo logo">Musik.</a>
+                <div class="footer__bottom">
+                    <ul class="footer__links">
+                        <li><a href="#" class="footer__link">Home</a></li>
+                        <li><a href="#" class="footer__link">Company</a></li>
+                        <li><a href="#" class="footer__link">Blog</a></li>
+                        <li><a href="#" class="footer__link">Contact Us</a></li>
+                        <li><a href="#" class="footer__link">Sitemap</a></li>
+                    </ul>
+                    <div class="footer__right">
+                        <div class="footer__socials socials" id="contact">
+                            <a href="#" class="socials__link"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="socials__link"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="socials__link"><img src="img/icons/in.png" alt="LinkedIn"></a>
+                            <a href="#" class="socials__link"><img src="img/icons/inst.png" alt="Instagram"></a>
+                        </div>
+                        <p class="footer__copyright">&copy; musik.com, 2021</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/main.js"></script>
+</body>
+</html>

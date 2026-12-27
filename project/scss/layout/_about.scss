@@ -1,0 +1,78 @@
+.about {
+    padding: 100px 0;
+
+    // Флекс-свойства теперь применяются к контейнеру
+    .container {
+        display: flex;
+        align-items: center;
+        gap: 80px;
+
+        @include respond-to(tablet) {
+            flex-direction: column;
+            gap: 50px;
+            text-align: center;
+        }
+    }
+
+    &__images {
+        position: relative;
+        flex: 1;
+        width: 100%;
+        min-height: 550px; 
+        
+        @include respond-to(tablet) {
+            min-height: 400px;
+        }
+        @include respond-to(mobile) {
+            min-height: 300px;
+        }
+    }
+
+    &__img {
+        border-radius: 24px;
+        object-fit: cover;
+        
+        &--back {
+            width: 460px;
+            height: 480px;
+            max-width: 80%;
+            opacity: 0.4;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        &--front {
+            width: 460px;
+            height: 480px;
+            max-width: 80%;
+            position: absolute;
+            top: 70px; 
+            left: 15%; 
+            z-index: 2;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+            
+            @include respond-to(mobile) {
+                top: 40px;
+                left: 10%;
+            }
+        }
+    }
+
+    &__content {
+        flex: 1;
+        width: 100%;
+    }
+
+    &__title {
+        @include font($fs-h2, $fw-bold, $lh-snug);
+        margin-bottom: 25px;
+        color: $text-dark;
+    }
+
+    &__text {
+        @include font($fs-body, $fw-regular, $lh-loose, none, $font-secondary);
+        color: $text-light;
+        margin-bottom: 35px;
+    }
+}

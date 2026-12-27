@@ -1,0 +1,105 @@
+.testimonials {
+    padding: 100px 0;
+    text-align: center;
+    overflow: hidden; // Чтобы боковые отзывы не создавали горизонтальный скролл
+
+    &__title {
+        @include font($fs-h2, $fw-bold, $lh-snug);
+        margin-bottom: 60px;
+        color: $text-dark;
+    }
+
+    &__wrapper {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+
+        // На планшетах и мобильных прячем боковые отзывы
+        @include respond-to(tablet) {
+            flex-direction: column;
+            gap: 20px;
+        }
+    }
+}
+
+.testimonial {
+    background: $white;
+    padding: 35px 30px;
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: all 0.3s ease;
+    position: relative;
+
+    // Боковые отзывы
+    &--side {
+        width: 280px;
+        opacity: 0.4;
+        transform: scale(0.85); // Уменьшаем
+        filter: blur(1px); // Легкое размытие (по желанию)
+
+        @include respond-to(tablet) {
+            display: none; // Скрываем на телефонах
+        }
+    }
+
+    // Центральный (главный) отзыв
+    &--main {
+        width: 400px;
+        background-color: $bg-light; // Твой светло-голубой/серый фон
+        box-shadow: 0 20px 50px rgba($primary-color, 0.1); // Синеватая тень
+        transform: scale(1.05); // Чуть больше
+        z-index: 2;
+        padding: 40px 35px;
+
+        @include respond-to(tablet) {
+            width: 100%;
+            max-width: 400px;
+            transform: scale(1);
+        }
+    }
+
+    // Кавычки
+    &__quote {
+        font-size: 30px;
+        color: $primary-color;
+        margin-bottom: 20px;
+        opacity: 0.5;
+    }
+
+    &__text {
+        @include font($fs-body, $fw-regular, $lh-loose, none, $font-secondary);
+        color: $text-light;
+        font-style: italic;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+
+    &__photo {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-bottom: 15px;
+        border: 3px solid $white; // Белая рамка вокруг фото
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    &__name {
+        @include font($fs-h4, $fw-bold, $lh-snug);
+        margin-bottom: 5px;
+        color: $text-dark;
+    }
+
+    &__site {
+        @include font($fs-additional, $fw-regular, $lh-normal);
+        color: $primary-color; // Ссылка на сайт синяя, как в макете
+        transition: opacity 0.3s ease;
+
+        &:hover {
+            opacity: 0.7;
+        }
+    }
+}
