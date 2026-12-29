@@ -1,6 +1,6 @@
 .schedule {
     padding: 100px 0;
-    text-align: center; // Центрируем заголовок и табы
+    text-align: center;
 
     &__title {
         @include font($fs-h2, $fw-bold, $lh-snug);
@@ -9,12 +9,12 @@
     }
 
     &__content {
-        text-align: left; // Возвращаем выравнивание по левому краю для таблицы
-        animation: fadeIn 0.5s ease-in-out; // Плавное появление при переключении табов
+        text-align: left;
+        animation: fadeIn 0.5s ease-in-out;
     }
 }
 
-// Анимация переключения табов
+
 @keyframes fadeIn {
     from { opacity: 0; transform: translateY(10px); }
     to { opacity: 1; transform: translateY(0); }
@@ -24,11 +24,9 @@
     background: $white;
     border-radius: 20px;
     overflow: hidden;
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05); // Легкая тень как в макете
-
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
     &__row {
         display: grid;
-        // Делим на 3 колонки: 1fr (время), 2fr (контент), 1.2fr (спикеры)
         grid-template-columns: 1fr 2fr 1.2fr;
         padding: 25px 30px;
         border-bottom: 1px solid rgba($text-light, 0.1);
@@ -38,15 +36,13 @@
             border-bottom: none;
         }
 
-        // Шапка таблицы
         &--header {
-            background-color: #F4F0FF; // Светло-фиолетовый, как в макете
+            background-color: #F4F0FF;
             @include font($fs-body, $fw-bold, $lh-normal);
             color: $primary-color;
             padding: 20px 30px;
         }
 
-        // На планшетах и мобилках перестраиваем в колонку
         @include respond-to(tablet) {
             grid-template-columns: 1fr;
             gap: 15px;
@@ -79,7 +75,6 @@
     }
 }
 
-// Карточка спикера
 .speaker {
     display: flex;
     align-items: center;
@@ -109,7 +104,6 @@
         color: $text-light;
     }
 
-    // Ссылки Preview / Live / Upcoming
     &__link {
         display: inline-flex;
         align-items: center;
@@ -126,7 +120,7 @@
             color: $primary-color;
         }
         &--live {
-            color: $accent-color; // Красный из твоих переменных
+            color: $accent-color;
         }
     }
 }
