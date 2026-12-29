@@ -1,7 +1,7 @@
 .testimonials {
     padding: 100px 0;
     text-align: center;
-    overflow: hidden; // Чтобы боковые отзывы не создавали горизонтальный скролл
+    overflow: hidden;
 
     &__title {
         @include font($fs-h2, $fw-bold, $lh-snug);
@@ -15,7 +15,6 @@
         align-items: center;
         gap: 30px;
 
-        // На планшетах и мобильных прячем боковые отзывы
         @include respond-to(tablet) {
             flex-direction: column;
             gap: 20px;
@@ -37,20 +36,20 @@
     &--side {
         width: 280px;
         opacity: 0.4;
-        transform: scale(0.85); // Уменьшаем
-        filter: blur(1px); // Легкое размытие (по желанию)
+        transform: scale(0.85); 
+        filter: blur(1px);
 
         @include respond-to(tablet) {
-            display: none; // Скрываем на телефонах
+            display: none;
         }
     }
 
-    // Центральный (главный) отзыв
+
     &--main {
         width: 400px;
-        background-color: $bg-light; // Твой светло-голубой/серый фон
-        box-shadow: 0 20px 50px rgba($primary-color, 0.1); // Синеватая тень
-        transform: scale(1.05); // Чуть больше
+        background-color: $bg-light; 
+        box-shadow: 0 20px 50px rgba($primary-color, 0.1); 
+        transform: scale(1.05); 
         z-index: 2;
         padding: 40px 35px;
 
@@ -61,7 +60,7 @@
         }
     }
 
-    // Кавычки
+
     &__quote {
         font-size: 30px;
         color: $primary-color;
@@ -83,7 +82,7 @@
         border-radius: 50%;
         object-fit: cover;
         margin-bottom: 15px;
-        border: 3px solid $white; // Белая рамка вокруг фото
+        border: 3px solid $white;
         box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
     }
 
@@ -95,7 +94,7 @@
 
     &__site {
         @include font($fs-additional, $fw-regular, $lh-normal);
-        color: $primary-color; // Ссылка на сайт синяя, как в макете
+        color: $primary-color;
         transition: opacity 0.3s ease;
 
         &:hover {
