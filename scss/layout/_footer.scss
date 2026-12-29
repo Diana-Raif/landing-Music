@@ -5,15 +5,14 @@
     margin-top: 80px; 
 
     &__content {
-        // Делаем футер колонкой (чтобы логотип был сверху)
         display: flex;
         flex-direction: column;
         padding-bottom: 40px;
         margin-bottom: 30px;
-        border-bottom: 1px solid rgba($white, 0.1); // Линия-разделитель
+        border-bottom: 1px solid rgba($white, 0.1);
 
         @include respond-to(tablet) {
-            align-items: center; // На планшетах центрируем всё
+            align-items: center;
             text-align: center;
         }
     }
@@ -23,15 +22,13 @@
         @include font($fs-h3, $fw-extrabold, $lh-tight);
         font-style: italic;
         transition: opacity 0.3s ease;
-        margin-bottom: 30px; // Отступ от логотипа до линии
+        margin-bottom: 30px;
 
         &:hover {
             opacity: 0.7;
         }
     }
 
-    // Создаем обертку для нижнего ряда (ссылки + соцсети)
-    // (Нам придется добавить ее в HTML)
     &__bottom {
         display: flex;
         justify-content: space-between;
@@ -71,7 +68,6 @@
         align-items: center;
     }
 
-    // Правая часть нижнего ряда (соцсети + копирайт)
     &__right {
         display: flex;
         align-items: center;
@@ -90,7 +86,6 @@
     }
 }
 
-// Стили для круглых кнопок соцсетей
 .socials {
     &__link {
         display: flex;
